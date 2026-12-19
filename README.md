@@ -80,4 +80,4 @@ Django REST Framework, Celery, Spring Security, JWT, SQL (MySQL e SQL Server), C
 
 ---
 
-🎮 Nas horas livres: jogos e futebol.
+🎮 Nas horas livres: estudo, jogo e assisto algo. Também jogo basquete e acompanho e jogo futebol.
