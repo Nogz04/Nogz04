@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v3.svg" alt="Matheus Nogueira · Desenvolvedor Backend · Python, Django, Java e Spring Boot" width="100%">
+<img src="assets/banner-v4.svg" alt="Matheus Nogueira · Desenvolvedor Backend · Python, Django, Java e Spring Boot" width="100%">
 
 <br>
 

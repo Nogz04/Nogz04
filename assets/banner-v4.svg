@@ -56,7 +56,7 @@
     <rect x="76" y="190" width="38" height="5" rx="2.5" fill="#5b8cff"/>
     <rect x="122" y="190" width="130" height="5" rx="2.5" fill="#ffc800"/>
 
-    <text x="76" y="236" class="mono" font-size="15" font-weight="700" letter-spacing="2.6" fill="#8fa8ff">CIÊNCIA DA COMPUTAÇÃO · UFN / DEV BACKEND</text>
+    <text x="76" y="236" class="mono" font-size="14" font-weight="700" letter-spacing="2" fill="#8fa8ff">BACHAREL EM CIÊNCIA DA COMPUTAÇÃO · UFN / DEV BACKEND</text>
 
     <text x="76" y="292" class="mono" font-size="22" fill="#ffc800" font-weight="700">›</text>
     <text x="102" y="292" class="mono" font-size="22" fill="#e8edff"><tspan fill="#8fa8ff">GET</tspan> /api/matheus <tspan fill="#4ade80" font-weight="700">200 OK</tspan></text>
