@@ -4,11 +4,11 @@
       <stop offset="0" stop-color="#0b1432"/>
       <stop offset="1" stop-color="#0d1a3a"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="0.12" cy="0.1" r="0.6">
-      <stop offset="0" stop-color="#ffc800" stop-opacity="0.16"/>
+    <radialGradient id="glowA" cx="0.88" cy="0.08" r="0.6">
+      <stop offset="0" stop-color="#ffc800" stop-opacity="0.15"/>
       <stop offset="1" stop-color="#ffc800" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowB" cx="0.9" cy="1" r="0.6">
+    <radialGradient id="glowB" cx="0.08" cy="1" r="0.6">
       <stop offset="0" stop-color="#2b6bff" stop-opacity="0.28"/>
       <stop offset="1" stop-color="#2b6bff" stop-opacity="0"/>
     </radialGradient>
@@ -27,52 +27,46 @@
   <rect width="1200" height="420" rx="22" fill="url(#glowB)"/>
   <rect x="0.5" y="0.5" width="1199" height="419" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
 
-  <!-- linha de status -->
+  <!-- janela de código (Python) -->
   <g>
-    <circle cx="58" cy="66" r="5" fill="#4ade80"/>
-    <text x="74" y="71" class="mono" font-size="15" fill="#8d9bc4">~/nogz04 · online · Santa Maria, RS</text>
-  </g>
+    <rect x="48" y="64" width="440" height="262" rx="14" fill="#08102a" stroke="#27346b"/>
+    <path d="M48 78a14 14 0 0 1 14-14h412a14 14 0 0 1 14 14v22H48z" fill="#0e1838"/>
+    <circle cx="73" cy="82" r="6" fill="#ff5f57"/>
+    <circle cx="95" cy="82" r="6" fill="#febc2e"/>
+    <circle cx="117" cy="82" r="6" fill="#28c840"/>
+    <text x="268" y="87" class="mono" font-size="12.5" fill="#6d7ba8" text-anchor="middle">views.py</text>
 
-  <!-- nome -->
-  <g>
-    <text x="52" y="168" class="sans" font-size="70" font-weight="800" textLength="600" lengthAdjust="spacingAndGlyphs"><tspan fill="#ffffff">Matheus </tspan><tspan fill="url(#nome)">Nogueira</tspan></text>
-    <rect x="52" y="190" width="130" height="5" rx="2.5" fill="#ffc800"/>
-    <rect x="190" y="190" width="38" height="5" rx="2.5" fill="#5b8cff"/>
-  </g>
-
-  <!-- subtítulo -->
-  <g>
-    <text x="52" y="236" class="mono" font-size="15" font-weight="700" letter-spacing="2.6" fill="#8fa8ff">CIÊNCIA DA COMPUTAÇÃO · UFN / DEV BACKEND</text>
-  </g>
-
-  <!-- prompt -->
-  <g>
-    <text x="52" y="292" class="mono" font-size="22" fill="#ffc800" font-weight="700">›</text>
-    <text x="78" y="292" class="mono" font-size="22" fill="#e8edff">python manage.py runserver</text>
-  </g>
-
-  <!-- tags -->
-  <g>
-    <text x="52" y="352" class="mono" font-size="12.5" letter-spacing="2.8" fill="#6d7ba8">BACKEND · PYTHON · DJANGO · JAVA · SPRING BOOT · SQL</text>
-  </g>
-
-  <!-- janela de código -->
-  <g>
-    <rect x="720" y="64" width="430" height="262" rx="14" fill="#08102a" stroke="#27346b"/>
-    <path d="M720 78a14 14 0 0 1 14-14h402a14 14 0 0 1 14 14v22H720z" fill="#0e1838"/>
-    <circle cx="745" cy="82" r="6" fill="#ff5f57"/>
-    <circle cx="767" cy="82" r="6" fill="#febc2e"/>
-    <circle cx="789" cy="82" r="6" fill="#28c840"/>
-    <text x="935" y="87" class="mono" font-size="12.5" fill="#6d7ba8" text-anchor="middle">matheus.ts</text>
-
-    <g class="mono" font-size="15">
-      <text x="742" y="134" fill="#6d7ba8">1</text><text x="772" y="134"><tspan fill="#c4a7ff">const</tspan><tspan fill="#e8edff"> matheus </tspan><tspan fill="#ff9ec7">=</tspan><tspan fill="#e8edff"> {</tspan></text>
-      <text x="742" y="162" fill="#6d7ba8">2</text><text x="772" y="162"><tspan fill="#7dd3fc">&#160;&#160;local</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"Santa Maria, RS"</tspan><tspan fill="#8d9bc4">,</tspan></text>
-      <text x="742" y="190" fill="#6d7ba8">3</text><text x="772" y="190"><tspan fill="#7dd3fc">&#160;&#160;formacao</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"Ciência da Comp. · UFN"</tspan><tspan fill="#8d9bc4">,</tspan></text>
-      <text x="742" y="218" fill="#6d7ba8">4</text><text x="772" y="218"><tspan fill="#7dd3fc">&#160;&#160;cargo</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"Estagiário Backend"</tspan><tspan fill="#8d9bc4">,</tspan></text>
-      <text x="742" y="246" fill="#6d7ba8">5</text><text x="772" y="246"><tspan fill="#7dd3fc">&#160;&#160;foco</tspan><tspan fill="#8d9bc4">: [</tspan><tspan fill="#86efac">"python"</tspan><tspan fill="#8d9bc4">, </tspan><tspan fill="#86efac">"django"</tspan><tspan fill="#8d9bc4">, </tspan><tspan fill="#86efac">"java"</tspan><tspan fill="#8d9bc4">],</tspan></text>
-      <text x="742" y="274" fill="#6d7ba8">6</text><text x="772" y="274"><tspan fill="#7dd3fc">&#160;&#160;status</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"aberto a oportunidades"</tspan><tspan fill="#8d9bc4">,</tspan></text>
-      <text x="742" y="302" fill="#6d7ba8">7</text><text x="772" y="302"><tspan fill="#e8edff">}</tspan></text>
+    <g class="mono" font-size="13.5">
+      <text x="70" y="134" fill="#6d7ba8">1</text><text x="100" y="134" fill="#ff9ec7">@api_view</text><text x="172" y="134"><tspan fill="#8d9bc4">([</tspan><tspan fill="#86efac">"GET"</tspan><tspan fill="#8d9bc4">])</tspan></text>
+      <text x="70" y="162" fill="#6d7ba8">2</text><text x="100" y="162"><tspan fill="#c4a7ff">def</tspan><tspan fill="#ffd866"> matheus</tspan><tspan fill="#8d9bc4">(</tspan><tspan fill="#e8edff">request</tspan><tspan fill="#8d9bc4">):</tspan></text>
+      <text x="70" y="190" fill="#6d7ba8">3</text><text x="100" y="190"><tspan fill="#c4a7ff">&#160;&#160;&#160;&#160;return</tspan><tspan fill="#7dd3fc"> Response</tspan><tspan fill="#8d9bc4">({</tspan></text>
+      <text x="70" y="218" fill="#6d7ba8">4</text><text x="100" y="218"><tspan fill="#86efac">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;"cargo"</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"Dev Backend"</tspan><tspan fill="#8d9bc4">,</tspan></text>
+      <text x="70" y="246" fill="#6d7ba8">5</text><text x="100" y="246"><tspan fill="#86efac">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;"stack"</tspan><tspan fill="#8d9bc4">: [</tspan><tspan fill="#86efac">"Python"</tspan><tspan fill="#8d9bc4">, </tspan><tspan fill="#86efac">"Java"</tspan><tspan fill="#8d9bc4">],</tspan></text>
+      <text x="70" y="274" fill="#6d7ba8">6</text><text x="100" y="274"><tspan fill="#86efac">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;"status"</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"aberto a oportunidades"</tspan><tspan fill="#8d9bc4">,</tspan></text>
+      <text x="70" y="302" fill="#6d7ba8">7</text><text x="100" y="302" fill="#8d9bc4">&#160;&#160;&#160;&#160;})</text>
     </g>
+  </g>
+
+  <!-- texto -->
+  <g transform="translate(478 0)">
+    <circle cx="82" cy="66" r="5" fill="#4ade80"/>
+    <text x="98" y="71" class="mono" font-size="15" fill="#8d9bc4">~/nogz04 · online · Santa Maria, RS</text>
+
+    <text x="76" y="168" class="sans" font-size="70" font-weight="800" textLength="600" lengthAdjust="spacingAndGlyphs"><tspan fill="#ffffff">Matheus </tspan><tspan fill="url(#nome)">Nogueira</tspan></text>
+    <rect x="76" y="190" width="38" height="5" rx="2.5" fill="#5b8cff"/>
+    <rect x="122" y="190" width="130" height="5" rx="2.5" fill="#ffc800"/>
+
+    <text x="76" y="236" class="mono" font-size="15" font-weight="700" letter-spacing="2.6" fill="#8fa8ff">CIÊNCIA DA COMPUTAÇÃO · UFN / DEV BACKEND</text>
+
+    <text x="76" y="292" class="mono" font-size="22" fill="#ffc800" font-weight="700">›</text>
+    <text x="102" y="292" class="mono" font-size="22" fill="#e8edff"><tspan fill="#8fa8ff">GET</tspan> /api/matheus <tspan fill="#4ade80" font-weight="700">200 OK</tspan></text>
+
+    <!-- etiquetas de stack -->
+    <rect x="76" y="322" width="160" height="30" rx="15" fill="#ffc800" fill-opacity="0.12" stroke="#ffc800" stroke-opacity="0.55"/>
+    <text x="156" y="342" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#ffd866" text-anchor="middle">PYTHON · DJANGO</text>
+    <rect x="246" y="322" width="150" height="30" rx="15" fill="#5b8cff" fill-opacity="0.12" stroke="#5b8cff" stroke-opacity="0.6"/>
+    <text x="321" y="342" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#9db8ff" text-anchor="middle">JAVA · SPRING</text>
+    <rect x="406" y="322" width="170" height="30" rx="15" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity="0.5"/>
+    <text x="491" y="342" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#86efac" text-anchor="middle">TDD · CLEAN ARCH</text>
   </g>
 </svg>
