@@ -1,6 +1,7 @@
 # Olá, eu sou o Matheus 👋
 
 **Desenvolvedor Backend | Python · Django · Java · Spring Boot**
+
 🎓 **Formado em Ciência da Computação** (dez/2026) pela [Universidade Franciscana (UFN)](https://www.ufn.edu.br/site/) · Santa Maria – RS, Brasil
 
 🟢 **Aberto a oportunidades** como desenvolvedor backend júnior (Santa Maria, Porto Alegre e remoto).
