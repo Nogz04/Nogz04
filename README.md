@@ -1,19 +1,28 @@
 # Olá, eu sou o Matheus 👋
 
 **Desenvolvedor Backend | Python · Django · Java · Spring Boot**
-Bacharel em Ciência da Computação pela [Universidade Franciscana (UFN)](https://www.ufn.edu.br/site/) · Santa Maria – RS, Brasil
+🎓 **Formado em Ciência da Computação** (dez/2026) pela [Universidade Franciscana (UFN)](https://www.ufn.edu.br/site/) · Santa Maria – RS, Brasil
 
-🟢 **Aberto a oportunidades** como desenvolvedor backend júnior (Santa Maria - RS e remoto).
+🟢 **Aberto a oportunidades** como desenvolvedor backend júnior (Santa Maria, Porto Alegre e remoto).
 
 ---
 
-## Sobre mim
+## Experiência
 
-- 💼 Estagiário de Desenvolvimento Backend na **GestãoDS** (abr/2026 – dez/2026), em um software médico (SaaS) em produção, com Python, Django e Django REST Framework.
+**Estagiário de Desenvolvimento Backend — GestãoDS** · abr/2026 – dez/2026
+Software médico para gestão de clínicas e consultórios (prontuário eletrônico, agenda, financeiro e fidelização de pacientes), usado por milhares de clínicas no Brasil.
+
+- 💻 Desenvolvimento de novos endpoints e funcionalidades com Python, Django e Django REST Framework.
 - 🏗️ Refatoração de código legado com **Clean Architecture** e **SOLID**, desacoplamento de apps com **gateways** e camadas anticorrupção (**ACL**) para integrações externas.
+- 🔏 Validação de assinaturas digitais via serviços externos, atendendo requisitos do **SBIS**.
+- 🩺 Redesign da impressão do prontuário e refatoração da agenda do sistema.
 - ⚙️ **Celery**, **Pub/Sub**, otimização de queries e correção de bugs em produção com **Sentry**.
 - ✅ **TDD**, testes unitários e de integração, pipelines no **GitLab** (SonarQube, padronização de código, pre-commit) e code review.
-- 🤝 Trabalho em equipe com QAs, tech lead, front-end, backend e PMs.
+- 🤝 Trabalho com QAs, tech lead, front-end, backend e PMs, incluindo apresentação de melhorias de arquitetura e passagem de conhecimento.
+
+## Formação
+
+**Bacharelado em Ciência da Computação** — Universidade Franciscana (UFN) · jan/2023 – dez/2026
 
 ---
 
@@ -42,7 +51,6 @@ Bacharel em Ciência da Computação pela [Universidade Franciscana (UFN)](https
   <img height="40" alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">&nbsp;&nbsp;
   <img height="40" alt="Spring" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">&nbsp;&nbsp;
   <img height="40" alt="MySQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">&nbsp;&nbsp;
-  <img height="40" alt="MongoDB" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg">&nbsp;&nbsp;
   <img height="40" alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">&nbsp;&nbsp;
   <img height="40" alt="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">&nbsp;&nbsp;
   <img height="40" alt="GitLab" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg">
@@ -50,7 +58,7 @@ Bacharel em Ciência da Computação pela [Universidade Franciscana (UFN)](https
 
 Django REST Framework, Celery, Spring Security, JWT, SQL (MySQL e SQL Server), Clean Architecture, SOLID, TDD, CI/CD, SonarQube, Sentry.
 
-**Também já utilizei** (porém não é minha stack principal)
+**Também já utilizei** (não é minha stack principal)
 
 <p>
   <img height="32" alt="C" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">&nbsp;&nbsp;
