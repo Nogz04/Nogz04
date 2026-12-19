@@ -48,7 +48,7 @@
   <!-- prompt -->
   <g>
     <text x="52" y="292" class="mono" font-size="22" fill="#ffc800" font-weight="700">›</text>
-    <text x="78" y="292" class="mono" font-size="22" fill="#e8edff">python manage.py runserver<tspan fill="#ffc800"> █</tspan></text>
+    <text x="78" y="292" class="mono" font-size="22" fill="#e8edff">python manage.py runserver</text>
   </g>
 
   <!-- tags -->
@@ -72,7 +72,7 @@
       <text x="742" y="218" fill="#6d7ba8">4</text><text x="772" y="218"><tspan fill="#7dd3fc">&#160;&#160;cargo</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"Estagiário Backend"</tspan><tspan fill="#8d9bc4">,</tspan></text>
       <text x="742" y="246" fill="#6d7ba8">5</text><text x="772" y="246"><tspan fill="#7dd3fc">&#160;&#160;foco</tspan><tspan fill="#8d9bc4">: [</tspan><tspan fill="#86efac">"python"</tspan><tspan fill="#8d9bc4">, </tspan><tspan fill="#86efac">"django"</tspan><tspan fill="#8d9bc4">, </tspan><tspan fill="#86efac">"java"</tspan><tspan fill="#8d9bc4">],</tspan></text>
       <text x="742" y="274" fill="#6d7ba8">6</text><text x="772" y="274"><tspan fill="#7dd3fc">&#160;&#160;status</tspan><tspan fill="#8d9bc4">: </tspan><tspan fill="#86efac">"aberto a oportunidades"</tspan><tspan fill="#8d9bc4">,</tspan></text>
-      <text x="742" y="302" fill="#6d7ba8">7</text><text x="772" y="302"><tspan fill="#e8edff">}</tspan><tspan fill="#ffc800"> █</tspan></text>
+      <text x="742" y="302" fill="#6d7ba8">7</text><text x="772" y="302"><tspan fill="#e8edff">}</tspan></text>
     </g>
   </g>
 </svg>
