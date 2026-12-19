@@ -1,10 +1,20 @@
-# Olá, eu sou o Matheus 👋
+<div align="center">
 
-**Desenvolvedor Backend | Python · Django · Java · Spring Boot**
+<img src="assets/banner.svg" alt="Matheus Nogueira · Desenvolvedor Backend · Python, Django, Java e Spring Boot" width="100%">
+
+<br>
+
+<a href="https://nogz04.github.io/portfolio/"><img alt="Portfólio" src="https://img.shields.io/badge/PORTF%C3%93LIO-ffc800?style=for-the-badge&logo=astro&logoColor=0d1a3a&labelColor=ffc800"></a>
+<a href="https://www.linkedin.com/in/matheus-nogueira-albuquerque-14abb5275/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0d1a3a?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://nogz04.github.io/portfolio/curriculo-matheus-nogueira.pdf"><img alt="Baixar currículo" src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-0d1a3a?style=for-the-badge&logo=adobeacrobatreader&logoColor=ffc800"></a>
+
+</div>
+
+<br>
 
 🎓 **Formado em Ciência da Computação** (dez/2026) pela [Universidade Franciscana (UFN)](https://www.ufn.edu.br/site/) · Santa Maria – RS, Brasil
 
-🟢 **Aberto a oportunidades** como desenvolvedor backend · [**Veja meu portfólio online ↗**](https://nogz04.github.io/portfolio/)
+🟢 **Aberto a oportunidades** como desenvolvedor backend · 🌐 [**Veja meu portfólio online ↗**](https://nogz04.github.io/portfolio/)
 
 ---
 
@@ -84,7 +94,6 @@ Django REST Framework, Celery, Spring Security, JWT, SQL (MySQL e SQL Server), C
 📧 [matheusnogueirati@gmail.com](mailto:matheusnogueirati@gmail.com)
 
 <p>
-  <a href="https://nogz04.github.io/portfolio/" target="_blank"><img alt="Portfólio" src="https://img.shields.io/badge/-Portf%C3%B3lio-%23ffc800?style=for-the-badge&logo=astro&logoColor=0d1a3a"></a>
   <a href="https://www.linkedin.com/in/matheus-nogueira-albuquerque-14abb5275/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
